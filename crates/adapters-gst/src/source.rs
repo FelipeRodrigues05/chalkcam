@@ -1,0 +1,1 @@
+// GStreamer video source adapter.

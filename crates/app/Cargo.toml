@@ -1,0 +1,22 @@
+[package]
+name = "chalkcam"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "chalkcam"
+path = "src/main.rs"
+
+[dependencies]
+chalkcam-domain.workspace = true
+chalkcam-application.workspace = true
+chalkcam-adapters-gst.workspace = true
+chalkcam-adapters-render.workspace = true
+chalkcam-adapters-system.workspace = true
+gtk4.workspace = true
+gstreamer.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+clap.workspace = true

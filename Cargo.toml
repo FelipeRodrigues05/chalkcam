@@ -1,0 +1,40 @@
+[workspace]
+members = [
+    "crates/domain",
+    "crates/application",
+    "crates/adapters-gst",
+    "crates/adapters-render",
+    "crates/adapters-system",
+    "crates/app",
+]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.92"
+
+[workspace.dependencies]
+gtk4 = { version = "0.11.5", features = ["v4_12"] }
+gstreamer = { version = "0.25.4", features = ["v1_22"] }
+gstreamer-app = "0.25.2"
+gstreamer-video = "0.25.4"
+tiny-skia = "0.12.0"
+fontdue = "0.9.5"
+crossbeam-channel = "0.5.17"
+async-channel = "2.5.0"
+v4l = "0.14.0"
+thiserror = "2.0"
+anyhow = "1.0"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+serde = { version = "1.0", features = ["derive"] }
+toml = "1.2"
+directories = "6.0.0"
+clap = { version = "4.6", features = ["derive"] }
+
+# Internal crates
+chalkcam-domain = { path = "crates/domain" }
+chalkcam-application = { path = "crates/application" }
+chalkcam-adapters-gst = { path = "crates/adapters-gst" }
+chalkcam-adapters-render = { path = "crates/adapters-render" }
+chalkcam-adapters-system = { path = "crates/adapters-system" }
