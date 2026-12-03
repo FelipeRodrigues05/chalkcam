@@ -1,0 +1,12 @@
+[package]
+name = "chalkcam-adapters-render"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+chalkcam-application.workspace = true
+chalkcam-domain.workspace = true
+tiny-skia.workspace = true
+fontdue.workspace = true
+tracing.workspace = true

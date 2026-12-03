@@ -1,0 +1,1 @@
+// Clock-independent instant type.
